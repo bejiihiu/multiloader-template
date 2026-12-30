@@ -24,7 +24,7 @@ slf4j = "2.0.20"
 annotations = "26.1.0"
 
 shadow = "9.6.1"
-run-task = "3.1.0"
+run-task = "3.2.0"
 
 # Тесты. junit-bom выравнивает версии всех jupiter-артефактов.
 junit = "6.1.3"
